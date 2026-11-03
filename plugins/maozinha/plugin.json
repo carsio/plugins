@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "maozinha",
+  "version": "0.1.0",
+  "description": "Dá ao agente controle local do computador por acessibilidade, mouse, teclado e capturas de tela. Suporte inicial a macOS.",
+  "repository": "https://github.com/carsio/plugins",
+  "homepage": "https://github.com/carsio/plugins/tree/main/plugins/maozinha",
+  "keywords": ["desktop", "accessibility", "macos", "computer-use", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mãozinha",
+        "logo": "./assets/logo.jpg",
+        "composerIcon": "./assets/logo.jpg",
+        "shortDescription": "Controle do computador",
+        "longDescription": "Controle local do macOS: leitura da árvore de acessibilidade, ações em elementos, aplicativos, mouse, teclado, rolagem, arraste e capturas de tela.",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Use o Mãozinha para operar o computador e concluir a tarefa solicitada."
+      }
+    }
+  }
+}

@@ -124,6 +124,24 @@
         "run"
       ],
       "source": "./plugins/run-forrest-run"
+    },
+    {
+      "name": "maozinha",
+      "source": "./plugins/maozinha",
+      "description": "Controle local do computador por acessibilidade, mouse, teclado e capturas de tela. Suporte inicial a macOS.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/carsio/plugins/tree/main/plugins/maozinha",
+      "keywords": [
+        "desktop",
+        "accessibility",
+        "macos",
+        "computer-use",
+        "mcp"
+      ],
+      "displayName": "Mãozinha",
+      "category": "Produtividade",
+      "icon": "./plugins/maozinha/assets/logo.jpg",
+      "repository": "https://github.com/carsio/plugins/tree/main/plugins/maozinha"
     }
   ]
 }

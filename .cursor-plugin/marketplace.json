@@ -37,6 +37,11 @@
       "name": "run-forrest-run",
       "source": "./plugins/run-forrest-run",
       "description": "Analisa o projeto, verifica dependências, diagnostica e configura a máquina do usuário, recomenda ajustes e instala tudo para rodar o projeto com gate obrigatório de confirmação."
+    },
+    {
+      "name": "maozinha",
+      "source": "./plugins/maozinha",
+      "description": "Controle local do computador por acessibilidade, mouse, teclado e capturas de tela. Suporte inicial a macOS."
     }
   ]
 }
