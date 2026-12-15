@@ -19,19 +19,9 @@
       "description": "Impede que o agente assine commits, merge requests ou qualquer texto com o próprio nome ou mencione uso de IA."
     },
     {
-      "name": "estou-cansado-chefe",
-      "source": "./plugins/estou-cansado-chefe",
-      "description": "Quando o uso está alto, a cota perto do fim ou o contexto perto do limite, toca o áudio e chama o subagente John Coffey."
-    },
-    {
       "name": "feedbackboard",
       "source": "./plugins/feedbackboard",
       "description": "Conecta o MCP remoto do FeedbackBoard para listar, inspecionar e atualizar feedbacks do Kanban."
-    },
-    {
-      "name": "sem-rodeios",
-      "source": "./plugins/sem-rodeios",
-      "description": "Ajuste instantâneo do tamanho (curto/longo) e tom (técnico, negócio, didático, código) da resposta do agente."
     },
     {
       "name": "run-forrest-run",

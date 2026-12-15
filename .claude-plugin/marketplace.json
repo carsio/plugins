@@ -48,22 +48,6 @@
       ]
     },
     {
-      "name": "estou-cansado-chefe",
-      "source": "./plugins/estou-cansado-chefe",
-      "description": "Quando o uso está alto, a cota perto do fim ou o contexto perto do limite, toca o áudio e chama o subagente John Coffey.",
-      "version": "1.0.0",
-      "author": {
-        "name": "Carsio Eddyo"
-      },
-      "category": "productivity",
-      "homepage": "https://github.com/carsio/plugins/tree/main/plugins/estou-cansado-chefe",
-      "keywords": [
-        "hooks",
-        "usage",
-        "quota"
-      ]
-    },
-    {
       "name": "feedbackboard",
       "source": "./plugins/feedbackboard",
       "description": "Conecta o MCP remoto do FeedbackBoard para listar, inspecionar e atualizar feedbacks do Kanban.",
@@ -78,27 +62,6 @@
         "mcp",
         "feedback",
         "kanban"
-      ]
-    },
-    {
-      "name": "sem-rodeios",
-      "source": "./plugins/sem-rodeios",
-      "description": "Ajuste instantâneo do tamanho (curto/longo) e tom (técnico, negócio, didático, código) da resposta do agente.",
-      "version": "1.0.1",
-      "author": {
-        "name": "Carsio Eddyo"
-      },
-      "category": "productivity",
-      "homepage": "https://github.com/carsio/plugins/tree/main/plugins/sem-rodeios",
-      "keywords": [
-        "sem-rodeios",
-        "tamanho",
-        "tom",
-        "curto",
-        "tech",
-        "biz",
-        "didatico",
-        "code"
       ]
     },
     {
